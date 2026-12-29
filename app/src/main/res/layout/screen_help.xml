@@ -1,0 +1,13 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="@dimen/space">
+    <TextView style="@style/LapaSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/brand" android:textColor="@color/accent"/>
+    <TextView style="@style/LapaTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/help_title" android:layout_marginTop="@dimen/space"/>
+    <TextView style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/help_subtitle"/>
+    <RadioGroup android:id="@+id/help_tabs" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="@dimen/small_space">
+        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/tasks_tab" android:checked="true" android:text="@string/tasks"/>
+        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/shelters_tab" android:text="@string/shelters"/>
+    </RadioGroup>
+    <TextView android:id="@+id/help_heading" style="@style/LapaSection" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:id="@+id/help_items" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+    </ScrollView>
+</LinearLayout>

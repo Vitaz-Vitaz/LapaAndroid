@@ -1,0 +1,12 @@
+<resources>
+    <dimen name="space">16dp</dimen>
+    <dimen name="small_space">8dp</dimen>
+    <dimen name="radius">16dp</dimen>
+    <dimen name="button_radius">28dp</dimen>
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="card_photo_height">150dp</dimen>
+    <dimen name="hero_image_size">128dp</dimen>
+    <dimen name="detail_photo_height">260dp</dimen>
+    <dimen name="icon_size">24dp</dimen>
+    <integer name="mock_delay_ms">2000</integer>
+</resources>

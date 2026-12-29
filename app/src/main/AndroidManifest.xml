@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:allowBackup="false" android:label="@string/app_name"
+        android:theme="@style/Theme.Lapa" android:supportsRtl="true">
+        <activity android:name=".FavoritesActivity" android:exported="false"/>
+        <activity android:name=".ProfileActivity" android:exported="false"/>
+        <activity android:name=".HelpActivity" android:exported="false"/>
+        <activity android:name=".SuccessActivity" android:exported="false"/>
+        <activity android:name=".RequestActivity" android:exported="false" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:name=".PetActivity" android:exported="false"/>
+        <activity android:name=".CatalogActivity" android:exported="false" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:name=".HomeActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

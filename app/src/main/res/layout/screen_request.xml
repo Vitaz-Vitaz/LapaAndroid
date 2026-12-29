@@ -1,0 +1,16 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/space">
+        <android.widget.Button android:id="@+id/back" style="@style/LapaSecondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/back"/>
+        <TextView style="@style/LapaTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space" android:text="@string/request_title"/>
+        <TextView style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/request_subtitle"/>
+        <TextView android:id="@+id/request_pet" style="@style/LapaBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card" android:padding="@dimen/space" android:layout_marginTop="@dimen/space"/>
+        <TextView style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space" android:text="@string/your_name"/>
+        <android.widget.EditText android:id="@+id/name_input" style="@style/LapaInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPersonName" android:singleLine="true" android:hint="@string/name_hint"/>
+        <TextView style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space" android:text="@string/phone_label"/>
+        <android.widget.EditText android:id="@+id/phone_input" style="@style/LapaInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="phone" android:singleLine="true" android:hint="@string/phone_hint"/>
+        <TextView style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/phone_format"/>
+        <TextView style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space" android:text="@string/comment_label"/>
+        <android.widget.EditText android:id="@+id/comment_input" style="@style/LapaInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textMultiLine" android:hint="@string/comment_hint"/>
+        <android.widget.Button android:id="@+id/send_request" style="@style/LapaButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/send_request" android:layout_marginTop="@dimen/space"/>
+    </LinearLayout>
+</ScrollView>

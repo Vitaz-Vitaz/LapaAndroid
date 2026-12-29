@@ -1,0 +1,18 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/space">
+        <TextView style="@style/LapaSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/brand" android:textColor="@color/accent"/>
+        <TextView style="@style/LapaTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/home_title" android:layout_marginTop="@dimen/space"/>
+        <TextView style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/home_subtitle"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space" android:orientation="horizontal" android:background="@drawable/bg_hero" android:gravity="center_vertical" android:padding="@dimen/space">
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView style="@style/LapaSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/hero_title"/>
+                <TextView style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/hero_subtitle"/>
+                <android.widget.Button android:id="@+id/find_pet" style="@style/LapaButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/find_pet" android:layout_marginTop="@dimen/small_space"/>
+            </LinearLayout>
+            <ImageView android:id="@+id/hero_photo" android:layout_width="@dimen/hero_image_size" android:layout_height="@dimen/hero_image_size" android:layout_marginStart="@dimen/small_space" android:background="@drawable/bg_card" android:clipToOutline="true" android:scaleType="centerCrop" android:contentDescription="@string/animal_photo"/>
+        </LinearLayout>
+        <TextView style="@style/LapaSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/how_help" android:layout_marginTop="@dimen/space"/>
+        <android.widget.Button android:id="@+id/open_help" style="@style/LapaSecondary" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/volunteer" android:layout_marginTop="@dimen/small_space"/>
+        <android.widget.Button android:id="@+id/open_favorites" style="@style/LapaSecondary" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/favorites" android:layout_marginTop="@dimen/small_space"/>
+    </LinearLayout>
+</ScrollView>

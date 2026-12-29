@@ -1,0 +1,17 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:orientation="vertical" android:padding="@dimen/space" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <android.widget.Button android:id="@+id/back" style="@style/LapaSecondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/back"/>
+        <ImageView android:id="@+id/detail_image" android:layout_width="match_parent" android:layout_height="@dimen/detail_photo_height" android:background="@drawable/bg_card" android:clipToOutline="true" android:scaleType="centerCrop" android:contentDescription="@string/animal_photo" android:layout_marginTop="@dimen/small_space"/>
+        <TextView android:id="@+id/detail_name" style="@style/LapaTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space"/>
+        <TextView android:id="@+id/detail_meta" style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/detail_tags" style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_hero" android:padding="@dimen/small_space" android:layout_marginTop="@dimen/small_space"/>
+        <TextView style="@style/LapaSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/character" android:layout_marginTop="@dimen/space"/>
+        <TextView android:id="@+id/detail_description" style="@style/LapaBody" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/detail_character" style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_hero" android:padding="@dimen/small_space" android:layout_marginTop="@dimen/small_space"/>
+        <TextView style="@style/LapaSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/health" android:layout_marginTop="@dimen/space"/>
+        <TextView android:id="@+id/detail_health" style="@style/LapaBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_success" android:padding="@dimen/small_space"/>
+        <TextView android:id="@+id/detail_shelter" style="@style/LapaBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card" android:layout_marginTop="@dimen/space" android:padding="@dimen/space"/>
+        <android.widget.Button android:id="@+id/toggle_favorite" style="@style/LapaSecondary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space"/>
+        <android.widget.Button android:id="@+id/request" style="@style/LapaButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/want_meet" android:layout_marginTop="@dimen/small_space"/>
+    </LinearLayout>
+</ScrollView>

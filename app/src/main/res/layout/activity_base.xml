@@ -1,0 +1,21 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/background">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <FrameLayout android:id="@+id/screen_content" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <LinearLayout android:id="@+id/state_panel" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:gravity="center" android:orientation="vertical" android:padding="@dimen/space" android:background="@color/background">
+            <ProgressBar android:id="@+id/progress" android:layout_width="48dp" android:layout_height="48dp"/>
+            <TextView android:id="@+id/state_text" style="@style/LapaBody" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:gravity="center" android:layout_marginTop="@dimen/space"/>
+            <android.widget.Button android:id="@+id/retry" style="@style/LapaButton" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/space" android:text="@string/retry"/>
+        </LinearLayout>
+    </FrameLayout>
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_nav" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/surface" app:menu="@menu/bottom_navigation"
+        app:itemIconTint="@color/nav_tint" app:itemTextColor="@color/nav_tint"
+        app:labelVisibilityMode="labeled"/>
+</LinearLayout>

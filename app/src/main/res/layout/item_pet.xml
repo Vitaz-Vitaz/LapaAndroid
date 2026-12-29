@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="@dimen/small_space" android:background="@drawable/bg_white"
+    android:layout_margin="@dimen/small_space" android:clickable="true" android:focusable="true">
+    <ImageView android:id="@+id/pet_image" android:layout_width="match_parent" android:layout_height="@dimen/card_photo_height"
+        android:background="@drawable/bg_card" android:clipToOutline="true" android:scaleType="centerCrop" android:contentDescription="@string/animal_photo"/>
+    <TextView android:id="@+id/pet_name" style="@style/LapaBody" android:textStyle="bold" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/small_space"/>
+    <TextView android:id="@+id/pet_meta" style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/pet_city" style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

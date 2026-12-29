@@ -1,0 +1,18 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/space">
+        <TextView style="@style/LapaSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/brand" android:textColor="@color/accent"/>
+        <TextView style="@style/LapaTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/person_title" android:layout_marginTop="@dimen/space"/>
+        <TextView style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/demo_note"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="@dimen/space" android:layout_marginTop="@dimen/space">
+            <TextView style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/profile_name_label"/>
+            <TextView android:id="@+id/profile_name" style="@style/LapaSection" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space" android:text="@string/email_label"/>
+            <TextView android:id="@+id/profile_email" style="@style/LapaBody" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space" android:text="@string/profile_phone"/>
+            <TextView android:id="@+id/profile_phone" style="@style/LapaBody" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space" android:text="@string/city_label"/>
+            <TextView android:id="@+id/profile_city" style="@style/LapaBody" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <android.widget.Button android:id="@+id/profile_favorites" style="@style/LapaButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/open_favorites" android:layout_marginTop="@dimen/space"/>
+    </LinearLayout>
+</ScrollView>

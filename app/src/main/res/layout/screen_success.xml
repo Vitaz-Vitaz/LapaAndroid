@@ -1,0 +1,17 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/space" android:gravity="center_horizontal">
+        <ImageView android:layout_width="96dp" android:layout_height="96dp" android:layout_marginTop="@dimen/space" android:padding="28dp" android:background="@drawable/bg_success" android:src="@drawable/ic_check" android:contentDescription="@string/success_icon"/>
+        <TextView style="@style/LapaTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/request_sent" android:gravity="center" android:layout_marginTop="@dimen/space"/>
+        <TextView style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="@string/demo_note"/>
+        <TextView android:id="@+id/success_text" style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center"/>
+        <TextView android:id="@+id/success_pet" style="@style/LapaBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card" android:padding="@dimen/space" android:layout_marginTop="@dimen/space"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="@dimen/space" android:layout_marginTop="@dimen/space">
+            <TextView style="@style/LapaSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/next_steps"/>
+            <TextView style="@style/LapaBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/step1" android:layout_marginTop="@dimen/small_space"/>
+            <TextView style="@style/LapaBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/step2" android:layout_marginTop="@dimen/small_space"/>
+            <TextView android:id="@+id/step3" style="@style/LapaBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/small_space"/>
+        </LinearLayout>
+        <android.widget.Button android:id="@+id/return_catalog" style="@style/LapaButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/back_catalog" android:layout_marginTop="@dimen/space"/>
+        <android.widget.Button android:id="@+id/return_home" style="@style/LapaSecondary" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/to_home" android:layout_marginTop="@dimen/small_space"/>
+    </LinearLayout>
+</ScrollView>

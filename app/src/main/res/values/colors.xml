@@ -1,0 +1,13 @@
+<resources>
+    <color name="background">#FFFCF7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card">#F3EDE5</color>
+    <color name="accent">#B3582F</color>
+    <color name="accent_soft">#F4E6D5</color>
+    <color name="text">#2B2825</color>
+    <color name="muted">#6B655E</color>
+    <color name="success">#46694A</color>
+    <color name="success_soft">#E9F0DF</color>
+    <color name="error">#B83A2A</color>
+    <color name="border">#F0ECE5</color>
+</resources>

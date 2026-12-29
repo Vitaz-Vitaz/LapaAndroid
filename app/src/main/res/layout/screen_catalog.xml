@@ -1,0 +1,13 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="@dimen/space">
+    <TextView style="@style/LapaSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/brand" android:textColor="@color/accent"/>
+    <TextView style="@style/LapaTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/catalog_title" android:layout_marginTop="@dimen/space"/>
+    <TextView android:id="@+id/catalog_count" style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <android.widget.EditText android:id="@+id/search_field" style="@style/LapaInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:inputType="text" android:hint="@string/search_hint" android:layout_marginTop="@dimen/space"/>
+    <RadioGroup android:id="@+id/filter_group" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="@dimen/small_space">
+        <RadioButton android:id="@+id/filter_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/all" android:checked="true"/>
+        <RadioButton android:id="@+id/filter_dogs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dogs"/>
+        <RadioButton android:id="@+id/filter_cats" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cats"/>
+    </RadioGroup>
+    <TextView android:id="@+id/list_empty" style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="@string/empty_pets" android:visibility="gone" android:padding="@dimen/space"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/pet_list" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="@dimen/small_space" android:clipToPadding="false"/>
+</LinearLayout>
