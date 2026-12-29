@@ -12,6 +12,7 @@
         <TextView android:id="@+id/detail_health" style="@style/LapaBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_success" android:padding="@dimen/small_space"/>
         <TextView android:id="@+id/detail_shelter" style="@style/LapaBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card" android:layout_marginTop="@dimen/space" android:padding="@dimen/space"/>
         <android.widget.Button android:id="@+id/toggle_favorite" style="@style/LapaSecondary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space"/>
+        <android.widget.Button android:id="@+id/share" style="@style/LapaSecondary" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/share" android:layout_marginTop="@dimen/small_space"/>
         <android.widget.Button android:id="@+id/request" style="@style/LapaButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/want_meet" android:layout_marginTop="@dimen/small_space"/>
     </LinearLayout>
 </ScrollView>
