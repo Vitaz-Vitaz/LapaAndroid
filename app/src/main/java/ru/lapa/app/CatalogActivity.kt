@@ -4,6 +4,7 @@ import android.os.Bundle
 import android.text.Editable
 import android.text.TextWatcher
 import android.view.View
+import android.widget.Button
 import android.widget.EditText
 import android.widget.RadioGroup
 import android.widget.TextView
@@ -20,6 +21,16 @@ class CatalogActivity : BaseActivity() {
 
     override fun render(data: AppData) {
         allPets = data.pets
+        // Открытие страницы избраного
+        val favoritesButton = findViewById<Button>(R.id.catalog_favorites)
+        val heart = androidx.core.content.ContextCompat.getDrawable(this, R.drawable.ic_favorite)
+        val iconSize = resources.getDimensionPixelSize(R.dimen.icon_size)
+        heart?.setBounds(0, 0, iconSize, iconSize)
+        favoritesButton.setCompoundDrawablesRelative(heart, null, null, null)
+        favoritesButton.compoundDrawablePadding = resources.getDimensionPixelSize(R.dimen.small_space)
+        favoritesButton.setOnClickListener {
+            openScreen(FavoritesActivity::class.java)
+        }
         query = restored?.getString("query") ?: ""
         filter = restored?.getString("filter") ?: "all"
         adapter = PetAdapter { openScreen(PetActivity::class.java, it.id) }
@@ -58,7 +69,7 @@ class CatalogActivity : BaseActivity() {
         val q = query.trim()
         val filtered = allPets.filter { pet ->
             (filter == "all" || pet.category == filter) &&
-                listOf(pet.name, pet.breed, pet.shelter, pet.city).any { it.contains(q, ignoreCase = true) }
+                    listOf(pet.name, pet.breed, pet.shelter, pet.city).any { it.contains(q, ignoreCase = true) }
         }
         adapter.submit(filtered)
         findViewById<TextView>(R.id.catalog_count).text = getString(R.string.pet_count, filtered.size)

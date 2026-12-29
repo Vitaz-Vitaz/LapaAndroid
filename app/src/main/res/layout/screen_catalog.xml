@@ -1,5 +1,14 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="@dimen/space">
-    <TextView style="@style/LapaSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/brand" android:textColor="@color/accent"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView style="@style/LapaSection" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="@string/brand" android:textColor="@color/accent"/>
+        <android.widget.Button android:id="@+id/catalog_favorites"
+            style="@style/LapaSecondary" android:layout_width="wrap_content"
+            android:layout_height="48dp" android:minHeight="48dp"
+            android:text="@string/favorites" android:textColor="@color/accent"/>
+    </LinearLayout>
     <TextView style="@style/LapaTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/catalog_title" android:layout_marginTop="@dimen/space"/>
     <TextView android:id="@+id/catalog_count" style="@style/LapaCaption" android:layout_width="match_parent" android:layout_height="wrap_content"/>
     <android.widget.EditText android:id="@+id/search_field" style="@style/LapaInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:inputType="text" android:hint="@string/search_hint" android:layout_marginTop="@dimen/space"/>
