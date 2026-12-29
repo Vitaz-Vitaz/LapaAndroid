@@ -30,6 +30,9 @@
     <string name="character">Характер</string>
     <string name="health">Здоровье</string>
     <string name="want_meet">Хочу познакомиться</string>
+    <string name="share">Поделиться</string>
+    <string name="share_pet">%1$s — %2$s, %3$s, %4$s. Город: %5$s. Приют «%6$s», %7$s.</string>
+    <string name="share_unavailable">Нет приложения, через которое можно поделиться</string>
     <string name="add_favorite">♡ В избранное</string>
     <string name="remove_favorite">♥ В избранном</string>
     <string name="pet_missing">Питомец не найден</string>

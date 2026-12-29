@@ -1,8 +1,11 @@
 package ru.lapa.app
 
+import android.content.ActivityNotFoundException
+import android.content.Intent
 import android.widget.Button
 import android.widget.ImageView
 import android.widget.TextView
+import android.widget.Toast
 
 class PetActivity : BaseActivity() {
     override val screenLayout = R.layout.screen_pet
@@ -29,6 +32,23 @@ class PetActivity : BaseActivity() {
         }
         update()
         favorite.setOnClickListener { LocalStore.toggleFavorite(this, pet.id); update() }
+        findViewById<Button>(R.id.share).setOnClickListener { sharePet(pet) }
         findViewById<Button>(R.id.request).setOnClickListener { openScreen(RequestActivity::class.java, pet.id) }
+    }
+
+    private fun sharePet(pet: Pet) {
+        val text = getString(
+            R.string.share_pet,
+            pet.name, pet.species, pet.breed, pet.age, pet.city, pet.shelter, pet.address
+        )
+        val send = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(Intent.EXTRA_TEXT, text)
+        }
+        try {
+            startActivity(Intent.createChooser(send, getString(R.string.share)))
+        } catch (_: ActivityNotFoundException) {
+            Toast.makeText(this, R.string.share_unavailable, Toast.LENGTH_SHORT).show()
+        }
     }
 }
